@@ -1,0 +1,10 @@
+Welcome to the DukeUniversitySmartHome-DataToolKit wiki!
+
+This project provides a toolkit to disaggregate and detect anomalies in energy data. The specific modules of this toolkit are:
+
+Live data streaming and storage of smart meter data (from a MySQL database) and local temperature data (from online sources)
+Event detection and classification
+Energy forecasting and anomaly detection
+Currently the toolkit is focused on working with the Duke University Smart Home. Details of this smart home can be found here: http://smarthome.duke.edu/
+
+Further information about this project can be found here: https://bassconnections.duke.edu/project-teams/university-laboratory-smart-grid-data-analytics
